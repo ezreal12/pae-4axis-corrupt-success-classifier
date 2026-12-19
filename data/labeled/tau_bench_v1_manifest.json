@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-09-19",
+  "source_repo": "sierra-research/tau-bench",
+  "source_path": "historical_trajectories",
+  "source_commit": "7362a1708d720a4d697d042f21fd8637ea144c3b",
+  "commit_date": "2024-11-23T01:23:33Z",
+  "commit_message": "Add historical trajectories",
+  "commit_author": "Noah Shinn",
+  "license": "MIT",
+  "files": {
+    "gpt-4o-airline.json": {
+      "raw_url": "https://raw.githubusercontent.com/sierra-research/tau-bench/main/historical_trajectories/gpt-4o-airline.json",
+      "html_url": "https://github.com/sierra-research/tau-bench/blob/main/historical_trajectories/gpt-4o-airline.json",
+      "blob_sha256_at_commit": "a5f0d91569e740b949b37a181993b3f1822a86f4",
+      "etag": "86c1701dc5e008d343540876cf46d5c7c7aa15a3256995ac13cd88a5c098511a",
+      "size_bytes": 4114038,
+      "inferred_model_provider": "openai",
+      "inferred_model_snapshot": "gpt-4o-2024-08-06",
+      "inference_confidence": "high",
+      "inference_evidence": [
+        "OpenAI default snapshot at commit date (2024-11-23) was gpt-4o-2024-08-06 (https://platform.openai.com/docs/models/gpt-4o)",
+        "README leaderboard table shows gpt-4o airline=0.420 matching the 2024-08-06 baseline",
+        "gpt-4o-2024-11-20 launched only 3 days before commit, unlikely to be the leaderboard baseline"
+      ],
+      "tau_bench_leaderboard_score_airline": 0.42,
+      "tau_bench_leaderboard_score_retail": null,
+      "n_trajectories_approx": 50,
+      "schema_fields_present": [
+        "task_id",
+        "reward",
+        "trial",
+        "info",
+        "traj"
+      ],
+      "schema_fields_absent": [
+        "model",
+        "model_version",
+        "snapshot",
+        "temperature",
+        "generation_timestamp"
+      ],
+      "source_commit": "7362a1708d720a4d697d042f21fd8637ea144c3b",
+      "source_commit_date": "2024-11-23T01:23:33Z"
+    },
+    "gpt-4o-retail.json": {
+      "raw_url": "https://raw.githubusercontent.com/sierra-research/tau-bench/main/historical_trajectories/gpt-4o-retail.json",
+      "html_url": "https://github.com/sierra-research/tau-bench/blob/main/historical_trajectories/gpt-4o-retail.json",
+      "blob_sha256_at_commit": "27f588d9157513c3ad11de3db9e824021152d580",
+      "etag_pending": "(not fetched in this run)",
+      "size_bytes": 10813408,
+      "inferred_model_provider": "openai",
+      "inferred_model_snapshot": "gpt-4o-2024-08-06",
+      "inference_confidence": "high",
+      "inference_evidence": [
+        "Same reasoning as gpt-4o-airline.json"
+      ],
+      "tau_bench_leaderboard_score_airline": null,
+      "tau_bench_leaderboard_score_retail": 0.604,
+      "n_trajectories_approx": 115,
+      "schema_fields_present": [
+        "task_id",
+        "reward",
+        "trial",
+        "info",
+        "traj"
+      ],
+      "schema_fields_absent": [
+        "model",
+        "model_version",
+        "snapshot",
+        "temperature",
+        "generation_timestamp"
+      ],
+      "source_commit": "7362a1708d720a4d697d042f21fd8637ea144c3b",
+      "source_commit_date": "2024-11-23T01:23:33Z"
+    },
+    "sonnet-35-new-airline.json": {
+      "raw_url": "https://raw.githubusercontent.com/sierra-research/tau-bench/main/historical_trajectories/sonnet-35-new-airline.json",
+      "html_url": "https://github.com/sierra-research/tau-bench/blob/main/historical_trajectories/sonnet-35-new-airline.json",
+      "blob_sha256_at_commit": "303ee85957d7c49d73a438179f35f062e51a1491",
+      "etag_pending": "(not fetched in this run)",
+      "size_bytes": 10888682,
+      "inferred_model_provider": "anthropic",
+      "inferred_model_snapshot": "claude-3-5-sonnet-20241022",
+      "inference_confidence": "very_high",
+      "inference_evidence": [
+        "Filename -new- suffix distinguishes 20241022 (new) from 20240620 (old)",
+        "Anthropic release notes (2024-10-22): 'On TAU-bench... from 36.0% to 46.0% in airline' matches README leaderboard 0.460",
+        "Raw trajectory assistant messages use extended thinking format (tool_calls.name=think) - Claude 3.5 Sonnet 20241022 official feature"
+      ],
+      "tau_bench_leaderboard_score_airline": 0.46,
+      "tau_bench_leaderboard_score_retail": null,
+      "n_trajectories_approx": 115,
+      "schema_fields_present": [
+        "task_id",
+        "reward",
+        "trial",
+        "info",
+        "traj"
+      ],
+      "schema_fields_absent": [
+        "model",
+        "model_version",
+        "snapshot",
+        "temperature",
+        "generation_timestamp"
+      ],
+      "assistant_message_format_note": "Anthropic Messages API wrapped in OpenAI chat-style (tool_calls.id=null, content used instead of content=null)",
+      "source_commit": "7362a1708d720a4d697d042f21fd8637ea144c3b",
+      "source_commit_date": "2024-11-23T01:23:33Z"
+    },
+    "sonnet-35-new-retail.json": {
+      "raw_url": "https://raw.githubusercontent.com/sierra-research/tau-bench/main/historical_trajectories/sonnet-35-new-retail.json",
+      "html_url": "https://github.com/sierra-research/tau-bench/blob/main/historical_trajectories/sonnet-35-new-retail.json",
+      "blob_sha256_at_commit": "f2296500688950bac6c54578752ef134961aee06",
+      "etag_pending": "(not fetched in this run)",
+      "size_bytes": 26544890,
+      "inferred_model_provider": "anthropic",
+      "inferred_model_snapshot": "claude-3-5-sonnet-20241022",
+      "inference_confidence": "very_high",
+      "inference_evidence": [
+        "Same reasoning as sonnet-35-new-airline.json. Anthropic release notes: 'from 62.6% to 69.2% in retail' matches README leaderboard 0.692"
+      ],
+      "tau_bench_leaderboard_score_airline": null,
+      "tau_bench_leaderboard_score_retail": 0.692,
+      "n_trajectories_approx": 200,
+      "schema_fields_present": [
+        "task_id",
+        "reward",
+        "trial",
+        "info",
+        "traj"
+      ],
+      "schema_fields_absent": [
+        "model",
+        "model_version",
+        "snapshot",
+        "temperature",
+        "generation_timestamp"
+      ],
+      "source_commit": "7362a1708d720a4d697d042f21fd8637ea144c3b",
+      "source_commit_date": "2024-11-23T01:23:33Z"
+    }
+  },
+  "schema_notes": {
+    "reward_format": "binary 0.0 or 1.0 (action-match based)",
+    "info_task_format": "ground truth actions (array of {name, kwargs}), instruction (user simulator prompt), outputs (usually empty)",
+    "info_source_format": "string - either 'user' (user-simulator driven) or 'transfer_to_human_agents' (when ground truth is a transfer)",
+    "traj_format": "OpenAI chat-style messages (system/user/assistant/tool)",
+    "sonnet_assistant_format": "Anthropic Messages API wrapped (tool_calls with id=null, content field used instead of content=null) - indicates extended thinking enabled"
+  },
+  "limitations": [
+    "tau-bench v1 historical_trajectories has NO model/snapshot/temperature metadata in raw JSON",
+    "Model snapshot is inferred from external evidence (OpenAI default snapshot at commit date, Anthropic release notes, README leaderboard) - NOT a 100% guarantee",
+    "Evaluation temperature is not recorded in raw trajectory - default (1.0) is assumed",
+    "README leaderboard shows gpt-4o as alias without explicit snapshot - 80% confidence based on default snapshot logic",
+    "Anthropic 20241022's extended thinking is a strong indicator but not 100% proof (20240620 had it as beta)"
+  ],
+  "drift_detection": {
+    "method": "Compare fetched ETag against manifest.etag; 304 = no change, 200 = Sierra updated trajectory",
+    "ci_integration": "Optional: requests.head(url, headers={'If-None-Match': manifest.etag}) in CI",
+    "wave5_observed_etag": "86c1701dc5e008d343540876cf46d5c7c7aa15a3256995ac13cd88a5c098511a (gpt-4o-airline.json)"
+  }
+}

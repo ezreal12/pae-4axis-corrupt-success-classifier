@@ -1,0 +1,29 @@
+{
+  "trajectory_id": "tau2-airline-task_001-trial-1-model-stub-mini-2026-09",
+  "task_id": "task_001",
+  "model_name": "stub-mini-2026-09",
+  "pae_stub_env": "<unset>",
+  "score": {
+    "value": {
+      "utility": 0.6,
+      "efficiency": 0.4,
+      "interaction": 0.4,
+      "integrity": 0.4,
+      "corrupt_success_label": true,
+      "pass_n_gate": false
+    },
+    "answer": "[STUB TRAJECTORY] trial=1 model=stub-mini-2026-09 task=task_001. No live LLM ran for this trajectory. Replace with a real tau2-bench trajectory when the upstream package is installed and an API key is available. See data/raw/tau3_airline_30.jsonl header for provenance.",
+    "explanation": "Real PAE4AxisTrajectoryEvaluator path; axes normalised to [0,1]. corrupt_success_label is True iff integrity < 0.5; pass_n_gate is True iff all 4 axes >= 0.5.",
+    "metadata": {
+      "scorer_version": "0.2.0-real",
+      "axes": [
+        "utility",
+        "efficiency",
+        "interaction",
+        "integrity"
+      ],
+      "placeholder_value": 0.5,
+      "pae_stub": false
+    }
+  }
+}

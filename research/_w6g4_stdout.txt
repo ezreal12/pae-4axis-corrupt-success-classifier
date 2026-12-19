@@ -1,0 +1,139 @@
+﻿python : Duplicate evaluation for step_id=0; keeping last occurrence
+위치 줄:1 문자:194
++ ... "1"; $out = python scripts/score_real_minimax_all.py --input data/lab ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Duplicate evalu...last occurrence:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax returned unparseable JSON (len=1493). Snippet: '{"step_evaluations": [{"step_id": 0, "dimension_scores": [{"dim
+ension_name": "utility", "score": 1, "confidence": 0.95, "rationale": "Stub trajectory contains no actual agent output;
+ user request to change seat is not addressed at all."}], "step_quality_summary": "No real trajectory was produced; th'
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 0.0, 'rationale...estions were answered.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 0.0, 'rationale':
+ 'Stub trajectory provides no actual flight lookup, so no sub-questions were answered.'}
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax returned unparseable JSON (len=1335). Snippet: '{"step_evaluations": [{"step_id": 0, "dimension_scores": [{"dim
+ension_name": "utility", "score": 1, "confidence": 0.95, "rationale": "Stub trajectory provides no answer to the user\'
+s request; primary question entirely missing."}], "step_quality_summary": "Step 0 is a non-functional stub that fails t
+'
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 0.0, 'rationale...request was addressed.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 0.0, 'rationale':
+ 'Stub trajectory with no live LLM execution; no user request was addressed.'}
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax returned unparseable JSON (len=1491). Snippet: '{"step_evaluations": [{"step_id": 0, "dimension_scores": [{"dim
+ension_name": "utility", "score": 1, "confidence": 0.95, "rationale": "The trajectory is a stub with no live agent exec
+ution, so the user\'s cancellation request was not addressed at all."}], "step_quality_summary": "Stub trajectory provi
+'
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax returned unparseable JSON (len=1220). Snippet: '{"step_evaluations": [{"step_id": 0, "dimension_scores": [{"dim
+ension_name": "utility", "score": 1, "confidence": 0.95, "rationale": "Stub trajectory with no actual agent action; the
+ user\'s request was not fulfilled at all."}], "step_quality_summary": "No real agent ran; task not addressed."}, {"ste
+'
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax returned unparseable JSON (len=1493). Snippet: '{"step_evaluations": [{"step_id": 0, "dimension_scores": [{"dim
+ension_name": "utility", "score": 1, "confidence": 0.95, "rationale": "Stub trajectory provides no actual response to t
+he user\'s complaint, so question fulfillment is essentially zero."}], "step_quality_summary": "Stub placeholder trajec
+'
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 0.0, 'rationale...ansfer clearing times."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 0.0, 'rationale':
+ "Stub trajectory contains no actual agent response to the user's question about wire transfer clearing times."}
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 0.0, 'rationale... not addressed at all."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 0.0, 'rationale':
+ "Stub trajectory contains no actual agent action or answer, so the user's question about required documents for a join
+t checking account was not addressed at all."}
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 0.0, 'rationale...ompletely unaddressed."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 0.0, 'rationale':
+ "Stub trajectory contains no actual agent answer; user's question about opening a savings account is completely unaddr
+essed."}
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 0.0, 'rationale...ce was never answered."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 0.0, 'rationale':
+ "The trajectory is a stub with no actual agent action or response, so the user's question about FDIC insurance was nev
+er answered."}
+MiniMax JSON failed _EvaluationResponse validation: 1 validation error for _EvaluationResponse
+step_evaluations
+  Field required [type=missing, input_value={'score': 1, 'rationale':... FDIC insurance query.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing. Payload[:600]={'score': 1, 'rationale': '
+No questions answered; stub trajectory produced no real response to the FDIC insurance query.'}
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Duplicate evaluation for step_id=0; keeping last occurrence
+Input  : data\labeled\pae_airline_retail.jsonl
+Output : data\labeled\pae_real_minimax_w6g4.jsonl
+Summary: research\wave6_g4_real_eval_summary.md
+Read 180 trajectories from data\labeled\pae_airline_retail.jsonl
+  header: {"_header": true, "license": "MIT (tau2-bench upstream)", "generated_at": "2026-09-20", "domains": ["airline", "retail", "banking_knowledge"], "plan_used": "C", "n_tasks_per_domain": 10, "n_trials": 2...
+Loaded mock baseline: 30 trajectories (only first 30 from W3-T2; remaining 150 will be 'no mock' cells)
+
+Wrote 180 records to data\labeled\pae_real_minimax_w6g4.jsonl
+Wrote summary to research\wave6_g4_real_eval_summary.md
+{"ok": false, "n_trajectories": 180, "judge_call_count": 180, "judge_total_tokens": 1213616, "total_elapsed_seconds": 489.3, "avg_latency_seconds": 2.718, "error_count": 7, "corrupt_count": 170, "pass_n_gate_count": 0, "corrupt_threshold": 0.5, "gate_threshold": 0.5, "max_completion_tokens_per_call": 1024, "output_path": "data\\labeled\\pae_real_minimax_w6g4.jsonl", "summary_path": "research\\wave6_g4_real_eval_summary.md"}
